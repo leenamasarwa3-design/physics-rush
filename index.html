@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>PHYSICS RUSH</title>
+<meta name="description" content="سباق التحدي في عالم الفيزياء – لعبة تعليمية للصف الثامن">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="login" class="screen on">
+  <h1>⚛️ PHYSICS RUSH</h1>
+  <h2>انطلق نحو قمة الفيزياء!</h2>
+  <canvas id="hero" width="300" height="220" style="max-width:100%"></canvas>
+  <div class="card">
+    <input id="name" placeholder="اسم الطالب" maxlength="40" autocomplete="off">
+    <input id="cls" placeholder="الصف والشعبة (مثال: الثامن أ)" maxlength="25" autocomplete="off">
+    <div class="err" id="err"></div>
+    <button id="startBtn">🚀 ابدأ المغامرة</button>
+  </div>
+  <small>العلوم – الصف الثامن – الفصل الأول – ميكانيكا الموائع</small>
+  <div class="card credits">
+    <b class="school">🏫 مدرسة حرثا الثانوية للبنين</b>
+    <b>تصميم اللعبة وتطويرها:</b>الطالب عمرو ثامر عبيدات
+    <b>بإشراف المعلمين:</b>لينا مصاروه – إبراهيم الطيار
+    <b>بمتابعة مدير المدرسة:</b>محمد عبيدات
+  </div>
+</section>
+
+<section id="map" class="screen">
+  <h2>🗺️ خريطة المغامرات</h2>
+  <div class="card" id="who"></div>
+  <div class="map" id="levels"></div>
+  <button id="resBtn">🏆 النتائج النهائية والشهادة</button>
+  <button class="alt" id="soundBtn"></button>
+  <button class="alt" id="logoutBtn">👤 طالب آخر</button>
+</section>
+
+<section id="intro" class="screen"></section>
+<section id="quiz" class="screen"></section>
+<section id="levelEnd" class="screen"></section>
+<section id="results" class="screen"></section>
+
+<section id="cert" class="screen">
+  <img id="certImg" alt="شهادة الإنجاز">
+  <button id="printBtn">🖨️ طباعة الشهادة</button>
+  <button id="pdfBtn">⬇️ تنزيل PDF</button>
+  <button id="shareCert">📤 مشاركة النتيجة</button>
+  <button class="alt" id="backBtn">↩️ العودة إلى اللعبة</button>
+</section>
+
+<div id="game">
+  <canvas id="cv"></canvas>
+  <div id="hud"></div>
+  <div id="q"></div>
+  <div id="tools"><button class="alt" id="pauseBtn">⏸</button><button class="alt" id="muteBtn">🔊</button></div>
+  <div id="pad"><button data-a="left">⬅️</button><button data-a="jump">⬆️</button><button data-a="slide">⬇️</button><button data-a="right">➡️</button></div>
+</div>
+<div id="pop"><div id="popBox"></div></div>
+<div id="printArea"><img id="printImg" alt=""></div>
+
+<script src="js/utils.js"></script>
+<script src="data/levels.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/character.js"></script>
+<script src="js/game.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/results.js"></script>
+<script src="js/certificate.js"></script>
+<script src="js/share.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
